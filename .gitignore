@@ -1,0 +1,23 @@
+# Dependensi dan hasil runtime
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Dihasilkan saat runtime (berisi path absolut mesin ini, tidak di-commit)
+**/_env.local.sh
+**/_env.local.bat
+
+# Hasil runtime: database verifikasi balik langganan, status pesanan, log
+**/multiline-ultra-report/
+*.db
+*.db-journal
+*.log
+
+# Tangkapan layar / rekaman layar (dapat berisi akun, nomor kartu, dan privasi lainnya)
+截图/
+screenshots/
+
+# Modul billing pihak ketiga (Play Billing 9.1.0, hak cipta milik Google, tidak didistribusikan bersama repositori)
+**/modules/*.apk

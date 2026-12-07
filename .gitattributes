@@ -1,0 +1,14 @@
+# Batch Windows wajib CRLF, kalau tidak cmd akan bermasalah saat eksekusi
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+
+# Skrip macOS / *nix dan Python semuanya LF
+*.sh        text eol=lf
+*.command   text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+
+# Biner
+*.apk       binary
+*.db        binary
+*.png       binary
